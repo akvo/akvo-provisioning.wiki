@@ -6,6 +6,6 @@ For now, I implemented [watchdog](https://github.com/gorakhargosh/watchdog), whi
 
 Unfortunately, synced folders in VirtualBox, and therefore shared folders in Vagrant, [don't propagate change events](https://www.virtualbox.org/ticket/10660), so using inotify doesn't work.
 
-As a result, the `watchmedo` script [forces use of filesystem polling](https://code.google.com/p/python-watchdog/source/browse/src/watchdog/watchmedo.py?r=c484d89a15e7b3e8c7eabd4e7ebec859db723489#331) using `--debug-force-polling`, an argument which isn't listed when using `--help` and whose name makes me a bit suspicious in case it goes away.
+This means that the `watchmedo` script won't suffice as it uses whatever `watchdog` chooses as the method of watching for file changes. There is a flag, `--debug-force-polling` which [forces use of filesystem polling](https://code.google.com/p/python-watchdog/source/browse/src/watchdog/watchmedo.py?r=c484d89a15e7b3e8c7eabd4e7ebec859db723489#331) however that only works with the `log` command.
 
-Should this cause problems in the future, it's [easy to write a custom watchdog script](https://github.com/gorakhargosh/watchdog#watchdog), or possibly, using the built in Gunicorn reloading might be sufficient (unless that also relies on inotify).
+As a result I have written a small custom watchdog script to force use of filesystem polling. In the future, using the built in Gunicorn reloading might be sufficient (unless that also relies on inotify).

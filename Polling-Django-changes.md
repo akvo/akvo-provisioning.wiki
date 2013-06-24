@@ -6,6 +6,6 @@ For now, I implemented [watchdog](https://github.com/gorakhargosh/watchdog), whi
 
 Unfortunately, synced folders in VirtualBox, and therefore shared folders in Vagrant, [don't propagate change events](https://www.virtualbox.org/ticket/10660), so using inotify doesn't work.
 
-As a result, the `watchmedo` script forces use of filesystem polling using `[--debug-force-polling](https://code.google.com/p/python-watchdog/source/browse/src/watchdog/watchmedo.py?r=c484d89a15e7b3e8c7eabd4e7ebec859db723489#331)`, an argument which isn't listed when using `--help` and whose name makes me a bit suspicious in case it goes away.
+As a result, the `watchmedo` script [forces use of filesystem polling](https://code.google.com/p/python-watchdog/source/browse/src/watchdog/watchmedo.py?r=c484d89a15e7b3e8c7eabd4e7ebec859db723489#331) using `--debug-force-polling`, an argument which isn't listed when using `--help` and whose name makes me a bit suspicious in case it goes away.
 
 Should this cause problems in the future, it's [easy to write a custom watchdog script](https://github.com/gorakhargosh/watchdog#watchdog), or possibly, using the built in Gunicorn reloading might be sufficient (unless that also relies on inotify).

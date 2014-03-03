@@ -81,3 +81,7 @@ And enable creating guests using Ubuntu 12.04
 cd /usr/lib/xen-tools
 ln -s debian.d precise.d
 ```
+
+# Create a Guest (domU)
+
+Available IPs: 144.76.208.17 to 144.76.208.30

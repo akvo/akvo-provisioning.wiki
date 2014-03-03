@@ -64,3 +64,20 @@ This will let Xen know we’re routing, not bridging, network traffic. Now open 
 ```
 #up route add -net 5.9.119.52 netmask 255.255.255.224 gw 5.9.119.51 eth0
 ```
+
+## Configure Guest Defaults
+
+Copy the contents of this page into `/etc/xen-tools/xen-tools.conf` - https://github.com/akvo/akvo-provisioning/wiki/xen-tools.conf . Note you will have to replace the IP and netmask.
+
+Create a directory for the guest images:
+
+```
+mkdir /xen
+```
+
+And enable creating guests using Ubuntu 12.04
+
+```
+cd /usr/lib/xen-tools
+ln -s debian.d precise.d
+```

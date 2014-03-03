@@ -8,7 +8,7 @@ There is a bug which sometimes occurs which prevents a server from restarting. A
 
 ## Install Xen
 
-This mostly came from http://clarkdave.net/2012/11/setting-up-ubuntu-12-04-and-xen-on-hetzner/
+This mostly came from http://clarkdave.net/2012/11/setting-up-ubuntu-12-04-and-xen-on-hetzner/ but has some important differences.
 
 ```
 apt-get update
@@ -79,9 +79,35 @@ And enable creating guests using Ubuntu 12.04
 
 ```
 cd /usr/lib/xen-tools
-ln -s debian.d precise.d
+cp -r lucid.d precise.d
 ```
 
 # Create a Guest (domU)
 
-Available IPs: 144.76.208.17 to 144.76.208.30
+First create the image. You can use additional options here, if you want to override settings in `xen-tools.conf`.
+
+```
+xen-create-image --hostname=<hostname> --ip=<IP address>
+```
+
+At the end, you will see a root password. Keep that handy. The image will boot automatically. Connect using
+
+```
+xm console <hostname>
+```
+
+Log in using `root` and the above password, then change the password immediately.
+
+Next, networking needs to be fixed. Edit `/etc/network/interfaces` and add this line to `eth0`:
+
+```
+pointopoint <same_ip_as_gateway>
+```
+
+Restart networking:
+
+```
+/etc/init.d/networking restart
+```
+
+Tada! You should probably `apt-get update` and `apt-get upgrade` at this point.

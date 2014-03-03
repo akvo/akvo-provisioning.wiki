@@ -15,15 +15,13 @@ fs      = ext3
 dist    = precise
 image   = sparse
 
-# the gateway IP here MUST be the IP address of your host machine,
-# and the netmask and broadcast addresses should match the output
-# for eth0 when you run `ifconfig`
+# the gateway IP here MUST be the IP address of the host machine
 gateway   = __IP_ADDRESS__
+# the netmask should be the netmask of the subnet assigned by
+# Hetzner - this may be different from that of the dom0!
 netmask   = __NETMASK__
-broadcast = __IP_ADDRESS__
-
-# prompt for a root password when creating a guest
-passwd = 1
+# Same as above - this is the broadcast of the additional subnet
+broadcast = __BROADCAST_
 
 kernel = /boot/vmlinuz-`uname -r`
 initrd = /boot/initrd.img-`uname -r`

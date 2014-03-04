@@ -27,6 +27,12 @@ And edit /etc/default/xen to contain this line:
 TOOLSTACK="xm"
 ```
 
+Allow use of many loopback interfaces - edit `/etc/modules` to include:
+
+```
+loop max_loop=255
+```
+
 Update grub and reboot:
 ```
 update-grub

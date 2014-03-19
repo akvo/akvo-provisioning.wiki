@@ -110,6 +110,15 @@ Next, networking needs to be fixed. Edit `/etc/network/interfaces` and add this 
 pointopoint <same_ip_as_gateway>
 ```
 
+Note: the only editor installed by default is `vi`. If you're not familiar with it, simply use the following keystrokes:
+
+```
+/gate (enter)
+yypcw
+pointopoint
+[Esc]:wq
+```
+
 Restart networking:
 
 ```

@@ -113,10 +113,10 @@ pointopoint <same_ip_as_gateway>
 Note: the only editor installed by default is `vi`. If you're not familiar with it, simply use the following keystrokes:
 
 ```
-/gate (enter)
+/gate <Enter>
 yypcw
 pointopoint
-\[Esc\]:wq
+<Esc>:wq
 ```
 
 Restart networking:

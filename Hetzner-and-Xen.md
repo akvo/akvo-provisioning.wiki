@@ -116,7 +116,7 @@ Note: the only editor installed by default is `vi`. If you're not familiar with 
 /gate (enter)
 yypcw
 pointopoint
-[Esc]:wq
+\[Esc\]:wq
 ```
 
 Restart networking:

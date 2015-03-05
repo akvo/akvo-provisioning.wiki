@@ -24,3 +24,8 @@ We're currently on 12.04.5 LTS which will be fine for a few more years (EOL is A
 ## DNS
 
 DNS is currently duplicated on loopia.se and pointhq.com which means we have multiple 'sources of truth' and the DNS records will update and propagate at different speeds. For better reliability we should have one single DNS host.
+
+## Load Balancing
+* Take into account the potential benefits of using load balancing
+* [HAproxy](http://www.haproxy.org/) seems the best option
+* About RSR: it is completely stateless, but we would need to move away images from local storage

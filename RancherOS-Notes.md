@@ -2,7 +2,7 @@
 
 ## Install Docker and Docker Machine
 
-``bash
+```bash
 brew install docker docker-machine
 ```
 

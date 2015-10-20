@@ -19,8 +19,8 @@ eval $(docker-machine env RancherOSMachine)
 ## Pull and run Keycloak
 
 ```bash
-docker pull akvo/keycloak
-docker run -p 8080:8080 akvo/keycloak
+docker pull jboss/keycloak
+docker run -p 8080:8080 jboss/keycloak
 ```
 
 ## Connect to Keycloak

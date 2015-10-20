@@ -1,6 +1,10 @@
 # RancherOS/Keycloak notes
 
-Setting up Keycloak as a Docker container in RancherOS
+## Install Docker and Docker Machine
+
+``bash
+brew install docker docker-machine
+```
 
 ## Create a RancherOS machine
 

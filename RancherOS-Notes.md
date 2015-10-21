@@ -24,7 +24,7 @@ eval $(docker-machine env RancherOSMachine)
 
 ## Pull and run Keycloak
 
-To run the Keycloak container service and have it log to stdout, do the following:
+To run the Keycloak container service and have it log to `stdout`, do the following:
 
 ```bash
 docker pull jboss/keycloak

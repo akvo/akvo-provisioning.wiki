@@ -2,7 +2,7 @@
 
 ## Install Docker and Docker Machine
 
-This document assumes that you have a recent version of [VirtualBox](https://www.virtualbox.org/) installed.
+Make sure you have a recent version of [VirtualBox](https://www.virtualbox.org/) installed, then:
 
 ```bash
 brew install docker docker-machine

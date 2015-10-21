@@ -40,4 +40,4 @@ In a new terminal window, use the following command to determine the IP address 
 docker-machine ip RancherOSMachine
 ```
 
-Open this IP address on port 8080 in your browser.
+Open this IP address on port 8080 in your browser. You should see the standard Keycloak welcome page.

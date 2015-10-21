@@ -24,6 +24,8 @@ eval $(docker-machine env RancherOSMachine)
 
 ## Pull and run Keycloak
 
+To run the Keycloak container service and have it log to stdout, do the following:
+
 ```bash
 docker pull jboss/keycloak
 docker run -p 8080:8080 jboss/keycloak
@@ -31,9 +33,10 @@ docker run -p 8080:8080 jboss/keycloak
 
 ## Connect to Keycloak
 
+In a new terminal window, use the following command to determine the IP address of the Docker machine:
+
 ```bash
 docker-machine ip RancherOSMachine
 ```
 
-This command will return an IP address. Open that IP address on port 8080
-in your browser.
+Open this IP address on port 8080 in your browser.

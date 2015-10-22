@@ -18,7 +18,7 @@ docker-machine create -d virtualbox --virtualbox-boot2docker-url \
 ```
 
 ## Setup local environment
-
+Point the docker client on your host to the docker daemon running inside the VM:
 ```bash
 eval $(docker-machine env RancherOSMachine)
 ```

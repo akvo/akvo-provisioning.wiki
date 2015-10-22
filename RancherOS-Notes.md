@@ -5,7 +5,7 @@
 Make sure you have a recent version of [VirtualBox](https://www.virtualbox.org/) installed, then:
 
 ```bash
-brew install docker docker-machine
+brew update && brew install docker docker-machine
 ```
 
 ## Create a RancherOS machine

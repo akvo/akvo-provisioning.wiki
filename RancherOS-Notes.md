@@ -13,7 +13,7 @@ boot2docker init
 
 ```bash
 docker-machine create -d virtualbox --virtualbox-boot2docker-url \
-  https://github.com/rancher/os/releases/download/v0.4.0-rc11/rancheros.iso \
+  https://github.com/rancher/os/releases/download/v0.4.0/rancheros.iso \
   RancherOSMachine
 ```
 

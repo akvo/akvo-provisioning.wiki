@@ -4,6 +4,7 @@
 ### Locally:
 
 * Install Docker, boot2docker and Docker Machine
+
 Make sure you have a recent version of [VirtualBox](https://www.virtualbox.org/) installed, then:
 ```bash
 brew update && brew install docker boot2docker docker-machine
